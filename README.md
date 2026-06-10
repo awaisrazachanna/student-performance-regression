@@ -1,4 +1,3 @@
-````markdown
 # Multiple Regression Analysis: Student Academic Performance
 
 ## Overview
@@ -137,13 +136,4 @@ Run the notebook:
 
 ```bash
 jupyter notebook notebooks/regression_analysis.ipynb
-```
-
-## Author
-
-Awais Ahmed Channa
-Student ID: 25860645
-Course: Data Statistics and Analysis
-
-```
 ```
